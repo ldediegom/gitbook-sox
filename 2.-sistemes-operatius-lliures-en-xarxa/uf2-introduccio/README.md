@@ -1,4 +1,9 @@
 # Introducció als sistemes operatius GNU/Linux
 
-1. [Introducció als sistemes operatius GNU/Linux](./)
-   * [Instal·lació de servidors GNU/Linux](uf2-instalacio-linuxserver.md)
+**GNU/Linux** és un sistema operatiu lliure i de codi obert àmpliament utilitzat en entorns de xarxa. Els seus orígens es troben en **UNIX**, un sistema operatiu desenvolupat als anys setanta que ja incorporava característiques avançades com el funcionament **multiusuari, la gestió eficient dels recursos i la comunicació entre equips connectats en xarxa**. Aquestes característiques el van convertir en una plataforma idònia per a universitats, centres de recerca i els primers servidors de xarxa.
+
+Durant els anys vuitanta van aparèixer diverses versions d'[UNIX](https://www.opengroup.org/unix) i es van desenvolupar projectes de programari lliure inspirats en la seva arquitectura. L'any 1991, [**Linus Torvalds**](https://github.com/torvalds) va crear el nucli [Linux](https://www.kernel.org/) mentre treballava amb [**MINIX**](https://www.minix3.org/index.html), un sistema operatiu educatiu inspirat en UNIX. La combinació del nucli Linux amb les eines del [**projecte GNU**](https://www.gnu.org/) va donar lloc al sistema [GNU/Linux](https://www.gnu.org/gnu/linux-and-gnu.en.html).
+
+En l'àmbit dels sistemes operatius en xarxa, GNU/Linux destaca per la seva estabilitat, seguretat i flexibilitat en la configuració de serveis com servidors web, DNS, correu electrònic o compartició de fitxers. En comparació, les primeres versions de **Windows** estaven orientades principalment a ordinadors personals i no disposaven de les mateixes capacitats de xarxa que els sistemes derivats d'UNIX. No va ser fins a l'arribada de Windows NT, l'any 1993 i, posteriorment, de les versions Windows Server, que la plataforma de Microsoft va començar a consolidar-se com una alternativa per a la gestió de xarxes i servidors.
+
+Actualment, tant Windows Server com GNU/Linux permeten gestionar xarxes corporatives. Tanmateix, GNU/Linux continua sent **el sistema predominant en servidors d'Internet, superordinadors i centres de dades** gràcies a la seva robustesa, flexibilitat i filosofia de codi obert.
